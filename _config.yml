@@ -1,140 +1,200 @@
 # Site
-repository: Git repository where your resume will be hosted, only required if you are hosting on GitHub (eg. sproogen/modern-resume-theme)
-# favicon: Directory of your favicon (eg. images/favicon.ico)(optional)
+repository: 你的GitHub用户名/仓库名  # 例如: wangxiaoyu/modern-resume-theme
+# favicon: images/favicon.ico
 
 # Content configuration version
 version: 2
 
 # Personal info
-name: 王筱雨/Sheri
-title: Your job title
-email: Your email (optional)
-# email_title: Email (Email title override)
-phone: Your phone number (optional)
-# phone_title: Phone (Phone title override)
-website: Your website (eg. https://google.com)(optional)
-# website_title: Web (Website title override)
-
-# Dark Mode (true/false/never)
+name: 王筱雨 / Sheri
+title: 转让定价高级经理 | CICPA | 安永8年经验
+email: 你的邮箱 (可选)
+phone: 你的手机号 (可选)
+website: https://你的用户名.github.io/仓库名 (可选)
 darkmode: false
 
-# Social links
-twitter_username: jekyllrb
-github_username:  jekyll
-stackoverflow_username: "00000001"
-dribbble_username: jekyll
-facebook_username: jekyll
-flickr_username: jekyll
-instagram_username: jekyll
-linkedin_username: jekyll
-xing_username: jekyll
-pinterest_username: jekyll
-youtube_username: jekyll
-orcid_username: 0000-0000-0000-0000
-googlescholar_username: D847cGsAAAAJ
+# Social links (全部留空或删除，因为你没有提供)
+# twitter_username:
+# github_username: 你的GitHub用户名
+# stackoverflow_username:
+# dribbble_username:
+# facebook_username:
+# flickr_username:
+# instagram_username:
+# linkedin_username: 你的LinkedIn用户名
+# xing_username:
+# pinterest_username:
+# youtube_username:
+# orcid_username:
+# googlescholar_username:
 
-# Additional icon links
-additional_links:
-- title: Link name
-  icon: Font Awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&s=brands&m=free)
-  url: Link url (eg. https://google.com)
-# - title: another link
-#   icon: font awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&s=brands&m=free)
-#   url: Link url (eg. https://google.com)
-
-# Google Analytics and Tag Manager
-# Using more than one of these may cause issues with reporting
-# gtm: "GTM-0000000"
-# gtag: "UA-00000000-0"
-# google_analytics: "UA-00000000-0"
+# Additional icon links (留空)
+# additional_links:
 
 # About Section
-# about_title: About Me (Use this to override about section title)
-about_profile_image: Directory of profile image (eg. images/profile.jpg)
-about_content: | # this will include new lines to allow paragraphs
-  Write an awesome description about yourself here, this supports markdown, so you can add [links](http://foobar.com) and highlight things <mark>like this</mark>.
+about_profile_image: # 放你的头像图片路径，例如 images/profile.jpg
+about_content: |
+  ### 个人优势
+  安永8年转让定价经验（高评分）/ CICPA / 生物医药及医疗器械行业经验
 
-  You can even add paragraphs by using empty lines like this and add anything else [markdown](https://www.markdownguide.org/getting-started#what-is-markdown) supports such as
-    - Lists
-    - Tables
-    - <a href="google.com">Links</a>
-    - Images ![alt text](/images/landscape-trees.jpg "Trees")
+  精通转让定价（TP）全领域：无形资产DEMPEPE分析 / 集团内劳务安排 / 全种类关联交易定价 / 全球TP合规文档及申报
+
+  跨境税务项目沟通协调经验：P2申报项目转让定价协同 / 海外多税务团队统筹及对接
 
 content:
-  - title: Projects # Title for the section
-    layout: list # Type of content section (list/text)
-    content:
-      - layout: left
-        border: weak  # Value of `weak` will display a weak border below this item. # Any 
-                      # other value (or no value) means no border will be displayed
-        title: Project name
-        link: Link to project (eg. sproogen.github.io/modern-resume-theme)(optional)
-        link_text: Link Text
-        additional_links:
-          - title:  Github page for project (eg. sproogen/modern-resume-theme)
-            icon: fab fa-github
-            url: Link to project (eg. sproogen.github.io/modern-resume-theme)(optional)
-          - title:  Github page for project (eg. sproogen/modern-resume-theme)
-            icon: fab fa-github
-            url: Link to project (eg. sproogen.github.io/modern-resume-theme)(optional)
-        quote: >
-          Short overview of the project (optional)
-        description: | # this will include new lines to allow paragraphs
-          Description about the work on/with the project
-  - title: Experience
+  - title: 工作经历
     layout: list
     content:
       - layout: right
-        title: Company name
-        sub_title: Job title
-        caption: Date Range (eg. November 2016 - present)
-        link: Link to company (optional)
-        quote: >
-          Short description of the company (optional)
-        description: | # this will include new lines to allow paragraphs
-          Description of role
-  - title: Education
+        title: 安永（中国）企业咨询有限公司 · 国际税 · 转让定价业务
+        sub_title: 现任高级经理 (M3) / 历年高评分员工
+        caption: 2018.10 – 至今 (7+年)
+        description: |
+          精通TP全模块（全球合规文档 / 全价值链筹划 / TP抗辩 / IPO / 单边预约定价安排），服务全行业跨国企业集团 / 大型上市公司 / 拟上市企业。
+
+  - title: 项目经历
+    layout: list
+    content:
+      - layout: left
+        border: weak
+        title: 全球转让定价合规、税优筹划与支柱二协同支持项目
+        sub_title: 跨境电商集团（科创板上市）| 项目经理 / 主要对接人
+        caption: 2019 – 2026（进行中）
+        description: |
+          **工作内容：**
+          - 全球转让定价合规（境内文档编写及境外协调）
+          - 转让定价筹划
+          - 日常转让定价咨询
+          - 协同支柱二团队进行国别报告安全港测算
+
+          **成果：** 高质量按时交付，陪伴式服务。从2019年单一服务范围（服务费4万），增长至目前全球全链路审计税务服务机会（服务费200万+）。
+
+      - layout: left
+        border: weak
+        title: 民营企业出海之全链路转让定价及税务架构筹划
+        sub_title: 大型零售企业（A股上市）| 项目经理 / 主要对接人 / 核心成员
+        caption: 2026（进行中）
+        description: |
+          **工作内容：**
+          - 境内境外全链路转让定价梳理及筹划
+          - 跨境资金池高阶分析
+          - 海外贸易平台及实质搭建
+
+          **成果：** 结合海外股权架构及业务需求，输出全链路中长期转让定价交易模式方案，向集团股东汇报并正在落地中。
+
+      - layout: left
+        border: weak
+        title: 民营企业出海之双总部战略下的转让定价及税务筹划
+        sub_title: 先进制造业企业集团（A股上市）| 项目经理 / 核心成员
+        caption: 2025
+        description: |
+          **工作内容：**
+          - 功能风险分析及企业定位
+          - 价值链及关键无形资产梳理及分析
+          - 中长期TP模型筹划建议
+          - 基准定位分析
+          - 合同审阅
+
+          **成果：** 输出短中长期双总部交易模式方案，协同企业出海供应链安全，合理利用首次销售法则及海外贸易平台优势，目前已成功落地。
+
+      - layout: left
+        border: weak
+        title: 民营企业出海之转让定价筹划及风险规避咨询
+        sub_title: 高增长游戏企业 | 项目经理 / 主要对接人 / 核心成员
+        caption: 2024 – 2025
+        description: |
+          **工作内容：**
+          - 风险规避方案
+          - 交易链条设计及定价支持
+          - 游戏软件授权费基准定位分析
+          - 财务数据测算及风险匡算
+          - 合同审阅
+
+          **成果：** 以决策树方式模拟多种拟定业务场景并向管理层汇报，从战略决策层面为管理层提供多种规避风险的思路，目前方案已落地且暂无税务问询。
+
+      - layout: left
+        border: weak
+        title: 转让定价特别纳税调整应对与争议抗辩
+        sub_title: 先进制造业企业 | 项目经理 / 核心成员
+        caption: 2026（进行中）
+        description: |
+          **项目背景：** 大额特许权使用费对外支付引发的税务机关关注
+
+          **工作内容：**
+          - 抗辩策略制定
+          - 说明信准备
+          - 与税务机关多轮沟通
+          - 内外部多利益相关方协调
+
+          **成果：** 目前已成功推翻税务机关对技术真实性及本地受益性的全盘否定。
+
+      - layout: left
+        border: weak
+        title: 大额高管费用税前列支税务争议应对及后续筹划
+        sub_title: 先进制造业企业 | 项目经理 / 主要对接人 / 核心成员
+        caption: 2026（进行中）
+        description: |
+          **工作内容：**
+          - 抗辩策略制定
+          - 说明信准备
+          - 补税方案测算
+          - 后续集团内劳务筹划方案
+
+          **成果：** 成功降低补税金额近千万，赢得后续集团内劳务筹划机会，出具的集团内高管费用分摊方案目前正在落地中。
+
+      - layout: left
+        border: weak
+        title: 转让定价合规、筹划及咨询项目（生物医药行业汇总）
+        sub_title: 覆盖多家生物医药及医疗器械行业客户
+        caption: 历年持续进行
+        description: |
+          项目涉及内容：
+          - 转让定价合规文档及管理层建议书
+          - 集团内研发项目安排、成本分摊及内部结算咨询
+          - 大额非贸交易对外付汇转让定价风险应对
+          - 无形资产授权交易定价协助及落地
+          - 全链路转让定价健康检查
+
+  - title: 教育背景
     layout: list
     content:
       - layout: top-right
-        title: Institution name
-        sub_title: Qualifications (eg. BA Performing Arts)
-        caption: Date Range (eg. 2016 - 2019)
-        quote: >
-          Short institution or course description (optional)
-        description: | # this will include new lines to allow paragraphs
-          Description of qualification
-  - title: A Little More About Me
-    layout: text
-    content: | # this will include new lines to allow paragraphs
-      This is where you can write a little more about yourself. You could title this section **Interests** and include some of your other interests.
+        title: 苏州大学
+        sub_title: 会计学硕士
+        caption: 2016 – 2018
 
-      Or you could title it **Skills** and write a bit more about things that make you more desirable, like *leadership* or *teamwork*
+      - layout: top-right
+        title: 河南财经政法大学
+        sub_title: 管理学学士（财务管理）+ 文学学士（英语双学位）
+        caption: 2012 – 2016
+
+  - title: 证书 · 语言
+    layout: text
+    content: |
+      - **中国注册会计师 (CICPA)**
+      - **雅思 7.0** | 口语流利，全英文档写作无碍
 
 # Footer
 footer_show_references: true
-# references_title: References on request (Override references text)
 
 # Build settings
-# theme: modern-resume-theme (Use this is you are hosting your resume yourself)
-# remote_theme: sproogen/modern-resume-theme (Use this if you are hosting your resume on GitHub)
+remote_theme: sproogen/modern-resume-theme
 
 sass:
   sass_dir: _sass
   style: compressed
 
 plugins:
- - jekyll-seo-tag
+  - jekyll-seo-tag
 
-exclude : [
-  "Gemfile",
-  "Gemfile.lock",
-  "node_modules",
-  "vendor/bundle/",
-  "vendor/cache/",
-  "vendor/gems/",
-  "vendor/ruby/",
-  "lib/",
-  "scripts/",
-  "docker-compose.yml",
-  ]
+exclude:
+  - "Gemfile"
+  - "Gemfile.lock"
+  - "node_modules"
+  - "vendor/bundle/"
+  - "vendor/cache/"
+  - "vendor/gems/"
+  - "vendor/ruby/"
+  - "lib/"
+  - "scripts/"
+  - "docker-compose.yml"
